@@ -1,0 +1,13 @@
+{
+  "app": "TaskFlow",
+  "version": "1.9.5",
+  "code": 15,
+  "date": "2026-12-10",
+  "notes": [
+    "Синхронизация через GitHub — работает без VPN",
+    "Кнопка «Проверить обновления» вверху экрана",
+    "Проверка обновлений при запуске"
+  ],
+  "apk": "https://taskflow-sync.kunikita7.workers.dev/dl/TaskFlow-1.9.5.apk",
+  "exe": "https://github.com/kunikita7-jpg/taskflow-releases/releases/download/v1.9.5/TaskFlow-Setup-1.9.5.exe"
+}
