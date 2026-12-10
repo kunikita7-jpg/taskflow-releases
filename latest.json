@@ -1,12 +1,12 @@
 {
   "app": "TaskFlow",
-  "version": "1.9.11",
-  "code": 21,
+  "version": "1.9.12",
+  "code": 22,
   "date": "2026-12-10",
   "notes": [
-    "В колонке «Выполнено» появилась подколонка «Доработать»",
-    "Версия сборки видна рядом с заголовком TaskFlow"
+    "В каждой колонке первые 4 задачи видны, остальные лежат стопкой и раскрываются при наведении или касании",
+    "Подколонка «Доработать» в колонке «Выполнено»"
   ],
-  "apk": "https://taskflow-sync.kunikita7.workers.dev/dl/TaskFlow-1.9.11.apk",
-  "exe": "https://github.com/kunikita7-jpg/taskflow-releases/releases/download/v1.9.11/TaskFlow-Setup-1.9.11.exe"
+  "apk": "https://taskflow-sync.kunikita7.workers.dev/dl/TaskFlow-1.9.12.apk",
+  "exe": "https://github.com/kunikita7-jpg/taskflow-releases/releases/download/v1.9.12/TaskFlow-Setup-1.9.12.exe"
 }
