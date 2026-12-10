@@ -1,12 +1,12 @@
 {
   "app": "TaskFlow",
-  "version": "1.9.7",
-  "code": 17,
+  "version": "1.9.8",
+  "code": 18,
   "date": "2026-12-10",
   "notes": [
-    "Исправлено скачивание обновления на ПК",
-    "Круглые кнопки вверху экрана: синхронизация, обновления, уведомления"
+    "Окна разделены цветом и категориями: рабочее и личное больше не сливаются",
+    "Окна одной категории держатся вместе"
   ],
-  "apk": "https://taskflow-sync.kunikita7.workers.dev/dl/TaskFlow-1.9.7.apk",
-  "exe": "https://github.com/kunikita7-jpg/taskflow-releases/releases/download/v1.9.7/TaskFlow-Setup-1.9.7.exe"
+  "apk": "https://taskflow-sync.kunikita7.workers.dev/dl/TaskFlow-1.9.8.apk",
+  "exe": "https://github.com/kunikita7-jpg/taskflow-releases/releases/download/v1.9.8/TaskFlow-Setup-1.9.8.exe"
 }
