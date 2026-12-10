@@ -1,14 +1,14 @@
 {
   "app": "TaskFlow",
-  "version": "1.9.17",
-  "code": 27,
+  "version": "1.9.18",
+  "code": 28,
   "date": "2026-12-10",
   "notes": [
+    "YJornal: таймер у пары считает минуты до конца занятия",
+    "YJornal: между парами видно «начнётся в 10:10»",
     "YJornal: расписание занятий плашками по дням недели",
-    "Проверка дня: три вопроса и стекло с галочкой",
-    "Индикатор часов у каждой пары",
     "Проверка обновлений: облако и GitHub, берётся самая новая версия"
   ],
-  "apk": "https://taskflow-sync.kunikita7.workers.dev/dl/TaskFlow-1.9.17.apk",
-  "exe": "https://github.com/kunikita7-jpg/taskflow-releases/releases/download/v1.9.17/TaskFlow-Setup-1.9.17.exe"
+  "apk": "https://taskflow-sync.kunikita7.workers.dev/dl/TaskFlow-1.9.18.apk",
+  "exe": "https://github.com/kunikita7-jpg/taskflow-releases/releases/download/v1.9.18/TaskFlow-Setup-1.9.18.exe"
 }
