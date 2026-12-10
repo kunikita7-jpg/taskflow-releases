@@ -1,12 +1,12 @@
 {
   "app": "TaskFlow",
-  "version": "1.9.13",
-  "code": 23,
+  "version": "1.9.14",
+  "code": 24,
   "date": "2026-12-10",
   "notes": [
-    "Задачи собираются в колоду: видны рёбра карточек, при наведении колода раскрывается",
-    "Стопка в каждой колонке, если задач больше трёх"
+    "Плавные анимации: карточки, панели и уведомления выезжают и вылетают с прозрачностью",
+    "Колода задач раскрывается мягко"
   ],
-  "apk": "https://taskflow-sync.kunikita7.workers.dev/dl/TaskFlow-1.9.13.apk",
-  "exe": "https://github.com/kunikita7-jpg/taskflow-releases/releases/download/v1.9.13/TaskFlow-Setup-1.9.13.exe"
+  "apk": "https://taskflow-sync.kunikita7.workers.dev/dl/TaskFlow-1.9.14.apk",
+  "exe": "https://github.com/kunikita7-jpg/taskflow-releases/releases/download/v1.9.14/TaskFlow-Setup-1.9.14.exe"
 }
