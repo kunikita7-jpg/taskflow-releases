@@ -1,12 +1,14 @@
 {
   "app": "TaskFlow",
-  "version": "1.9.15",
-  "code": 25,
+  "version": "1.9.17",
+  "code": 27,
   "date": "2026-12-10",
   "notes": [
-    "«Доработать»: все задачи лежат одной стопкой и раскрываются",
-    "«Готово»: карточки как матовое стекло, с галочкой по центру"
+    "YJornal: расписание занятий плашками по дням недели",
+    "Проверка дня: три вопроса и стекло с галочкой",
+    "Индикатор часов у каждой пары",
+    "Проверка обновлений: облако и GitHub, берётся самая новая версия"
   ],
-  "apk": "https://taskflow-sync.kunikita7.workers.dev/dl/TaskFlow-1.9.15.apk",
-  "exe": "https://github.com/kunikita7-jpg/taskflow-releases/releases/download/v1.9.15/TaskFlow-Setup-1.9.15.exe"
+  "apk": "https://taskflow-sync.kunikita7.workers.dev/dl/TaskFlow-1.9.17.apk",
+  "exe": "https://github.com/kunikita7-jpg/taskflow-releases/releases/download/v1.9.17/TaskFlow-Setup-1.9.17.exe"
 }
