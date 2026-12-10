@@ -1,12 +1,12 @@
 {
   "app": "TaskFlow",
-  "version": "1.9.9",
-  "code": 19,
+  "version": "1.9.10",
+  "code": 20,
   "date": "2026-12-10",
   "notes": [
-    "Скачивание обновления на ПК: кнопка «Скачать» открывает браузер",
-    "Окна разделены цветом и категориями"
+    "Версия сборки видна рядом с заголовком TaskFlow",
+    "Исправлено скачивание обновления на ПК"
   ],
-  "apk": "https://taskflow-sync.kunikita7.workers.dev/dl/TaskFlow-1.9.9.apk",
-  "exe": "https://github.com/kunikita7-jpg/taskflow-releases/releases/download/v1.9.9/TaskFlow-Setup-1.9.9.exe"
+  "apk": "https://taskflow-sync.kunikita7.workers.dev/dl/TaskFlow-1.9.10.apk",
+  "exe": "https://github.com/kunikita7-jpg/taskflow-releases/releases/download/v1.9.10/TaskFlow-Setup-1.9.10.exe"
 }
