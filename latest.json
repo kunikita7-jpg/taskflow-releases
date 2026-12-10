@@ -1,12 +1,12 @@
 {
   "app": "TaskFlow",
-  "version": "1.9.6",
-  "code": 16,
+  "version": "1.9.7",
+  "code": 17,
   "date": "2026-12-10",
   "notes": [
-    "Круглые кнопки вверху экрана: синхронизация, обновления, уведомления",
-    "Синхронизация через GitHub — работает без VPN"
+    "Исправлено скачивание обновления на ПК",
+    "Круглые кнопки вверху экрана: синхронизация, обновления, уведомления"
   ],
-  "apk": "https://taskflow-sync.kunikita7.workers.dev/dl/TaskFlow-1.9.6.apk",
-  "exe": "https://github.com/kunikita7-jpg/taskflow-releases/releases/download/v1.9.6/TaskFlow-Setup-1.9.6.exe"
+  "apk": "https://taskflow-sync.kunikita7.workers.dev/dl/TaskFlow-1.9.7.apk",
+  "exe": "https://github.com/kunikita7-jpg/taskflow-releases/releases/download/v1.9.7/TaskFlow-Setup-1.9.7.exe"
 }
