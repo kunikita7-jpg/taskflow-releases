@@ -1,12 +1,12 @@
 {
   "app": "TaskFlow",
-  "version": "1.9.22",
-  "code": 32,
+  "version": "1.9.23",
+  "code": 33,
   "date": "2026-12-11",
   "notes": [
-    "Новый стиль оформления «Стекло»: светлый фон, матовые панели, тёмная верхняя панель",
-    "Кнопка со стилями рядом с уведомлениями: выбор сохраняется на устройстве"
+    "Новый стиль «Сад»: фото сада на фоне, тёмное стекло, тонкие светлые рамки",
+    "В меню стилей теперь три варианта: Стандартный, Стекло и Сад"
   ],
-  "apk": "https://taskflow-sync.kunikita7.workers.dev/dl/TaskFlow-1.9.22.apk",
-  "exe": "https://github.com/kunikita7-jpg/taskflow-releases/releases/download/v1.9.22/TaskFlow-Setup-1.9.22.exe"
+  "apk": "https://taskflow-sync.kunikita7.workers.dev/dl/TaskFlow-1.9.23.apk",
+  "exe": "https://github.com/kunikita7-jpg/taskflow-releases/releases/download/v1.9.23/TaskFlow-Setup-1.9.23.exe"
 }
