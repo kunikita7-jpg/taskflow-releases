@@ -1,13 +1,13 @@
 {
   "app": "TaskFlow",
-  "version": "1.9.20",
-  "code": 30,
-  "date": "2026-12-10",
+  "version": "1.9.21",
+  "code": 31,
+  "date": "2026-12-11",
   "notes": [
+    "Новое поле «На день недели»: выберите день, и в этот день задача станет первой и подсветится пурпурным",
     "YJornal: строки по неделям месяца, плашки дней раскрываются и сворачиваются",
-    "Значок в трее на ПК виден и открывает окно по клику",
-    "YJornal: таймер у пары считает минуты до конца занятия"
+    "Значок в трее на ПК виден и открывает окно по клику"
   ],
-  "apk": "https://taskflow-sync.kunikita7.workers.dev/dl/TaskFlow-1.9.20.apk",
-  "exe": "https://github.com/kunikita7-jpg/taskflow-releases/releases/download/v1.9.20/TaskFlow-Setup-1.9.20.exe"
+  "apk": "https://taskflow-sync.kunikita7.workers.dev/dl/TaskFlow-1.9.21.apk",
+  "exe": "https://github.com/kunikita7-jpg/taskflow-releases/releases/download/v1.9.21/TaskFlow-Setup-1.9.21.exe"
 }
