@@ -1,13 +1,13 @@
 {
   "app": "TaskFlow",
-  "version": "1.9.25",
-  "code": 34,
-  "date": "2026-12-11",
+  "version": "1.9.42",
+  "code": 49,
+  "date": "2026-12-12",
   "notes": [
-    "Стиль «Рассвет» стал стеклянным: размытие фона и блики",
-    "Панель меню, колонки, карточки и формы — полупрозрачное стекло",
-    "Кнопки, поля и чипы получили глянцевый блик"
+    "Журнал занятий: пять видов расписания",
+    "Стопка, Сетка, Колонки с перетаскиванием, Поток и Фокус",
+    "Круг суток с дугами занятий в виде «Фокус»"
   ],
-  "apk": "https://taskflow-sync.kunikita7.workers.dev/dl/TaskFlow-1.9.25.apk",
-  "exe": "https://github.com/kunikita7-jpg/taskflow-releases/releases/download/v1.9.25/TaskFlow-Setup-1.9.25.exe"
+  "apk": "https://taskflow-sync.kunikita7.workers.dev/dl/TaskFlow-1.9.42.apk",
+  "exe": "https://github.com/kunikita7-jpg/taskflow-releases/releases/download/v1.9.42/TaskFlow-Setup-1.9.42.exe"
 }
