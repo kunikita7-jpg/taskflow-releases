@@ -1,12 +1,12 @@
 {
   "app": "TaskFlow",
-  "version": "1.9.44",
-  "code": 51,
+  "version": "1.9.45",
+  "code": 52,
   "date": "2026-12-12",
   "notes": [
-    "Вид «Поток»: окно больше не уезжает за край экрана",
-    "Лента времени прокручивается внутри окна"
+    "Вид «Фокус»: убрана полоса прокрутки",
+    "Вид «Поток»: окно больше не уезжает за край экрана"
   ],
-  "apk": "https://taskflow-sync.kunikita7.workers.dev/dl/TaskFlow-1.9.44.apk",
-  "exe": "https://github.com/kunikita7-jpg/taskflow-releases/releases/download/v1.9.44/TaskFlow-Setup-1.9.44.exe"
+  "apk": "https://taskflow-sync.kunikita7.workers.dev/dl/TaskFlow-1.9.45.apk",
+  "exe": "https://github.com/kunikita7-jpg/taskflow-releases/releases/download/v1.9.45/TaskFlow-Setup-1.9.45.exe"
 }
