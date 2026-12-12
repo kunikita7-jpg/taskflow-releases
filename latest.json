@@ -1,13 +1,12 @@
 {
   "app": "TaskFlow",
-  "version": "1.9.42",
-  "code": 49,
+  "version": "1.9.43",
+  "code": 50,
   "date": "2026-12-12",
   "notes": [
-    "Журнал занятий: пять видов расписания",
-    "Стопка, Сетка, Колонки с перетаскиванием, Поток и Фокус",
-    "Круг суток с дугами занятий в виде «Фокус»"
+    "Вид «Фокус»: убрана полоса прокрутки",
+    "Список занятий прокручивается внутри окна без полосы"
   ],
-  "apk": "https://taskflow-sync.kunikita7.workers.dev/dl/TaskFlow-1.9.42.apk",
-  "exe": "https://github.com/kunikita7-jpg/taskflow-releases/releases/download/v1.9.42/TaskFlow-Setup-1.9.42.exe"
+  "apk": "https://taskflow-sync.kunikita7.workers.dev/dl/TaskFlow-1.9.43.apk",
+  "exe": "https://github.com/kunikita7-jpg/taskflow-releases/releases/download/v1.9.43/TaskFlow-Setup-1.9.43.exe"
 }
