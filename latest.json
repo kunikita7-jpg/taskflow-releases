@@ -1,12 +1,12 @@
 {
   "app": "TaskFlow",
-  "version": "1.9.47",
-  "code": 54,
+  "version": "1.9.48",
+  "code": 55,
   "date": "2026-12-12",
   "notes": [
-    "Журнал: каждый новый файл добавляет новую неделю",
-    "Старые недели и их занятия остаются на месте"
+    "Журнал: приложение само находит дни, предметы и аудитории в файле",
+    "Каждый новый файл добавляет новую неделю"
   ],
-  "apk": "https://taskflow-sync.kunikita7.workers.dev/dl/TaskFlow-1.9.47.apk",
-  "exe": "https://github.com/kunikita7-jpg/taskflow-releases/releases/download/v1.9.47/TaskFlow-Setup-1.9.47.exe"
+  "apk": "https://taskflow-sync.kunikita7.workers.dev/dl/TaskFlow-1.9.48.apk",
+  "exe": "https://github.com/kunikita7-jpg/taskflow-releases/releases/download/v1.9.48/TaskFlow-Setup-1.9.48.exe"
 }
