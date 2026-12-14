@@ -1,12 +1,13 @@
 {
   "app": "TaskFlow",
-  "version": "1.9.50",
-  "code": 56,
+  "version": "1.9.51",
+  "code": 57,
   "date": "2026-12-14",
   "notes": [
-    "Журнал: любую неделю можно удалить кнопкой ×",
+    "Журнал: строка-заголовок из файла больше не попадает в расписание",
+    "Любую неделю можно удалить кнопкой ×",
     "Повторная загрузка файла вернёт неделю"
   ],
-  "apk": "https://taskflow-sync.kunikita7.workers.dev/dl/TaskFlow-1.9.50.apk",
-  "exe": "https://github.com/kunikita7-jpg/taskflow-releases/releases/download/v1.9.50/TaskFlow-Setup-1.9.50.exe"
+  "apk": "https://taskflow-sync.kunikita7.workers.dev/dl/TaskFlow-1.9.51.apk",
+  "exe": "https://github.com/kunikita7-jpg/taskflow-releases/releases/download/v1.9.51/TaskFlow-Setup-1.9.51.exe"
 }
