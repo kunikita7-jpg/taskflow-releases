@@ -1,12 +1,12 @@
 {
   "app": "TaskFlow",
-  "version": "1.9.46",
-  "code": 53,
+  "version": "1.9.47",
+  "code": 54,
   "date": "2026-12-12",
   "notes": [
-    "Журнал: импорт расписания из Excel и CSV работает",
-    "Файл можно перетащить в журнал или выбрать кнопкой"
+    "Журнал: каждый новый файл добавляет новую неделю",
+    "Старые недели и их занятия остаются на месте"
   ],
-  "apk": "https://taskflow-sync.kunikita7.workers.dev/dl/TaskFlow-1.9.46.apk",
-  "exe": "https://github.com/kunikita7-jpg/taskflow-releases/releases/download/v1.9.46/TaskFlow-Setup-1.9.46.exe"
+  "apk": "https://taskflow-sync.kunikita7.workers.dev/dl/TaskFlow-1.9.47.apk",
+  "exe": "https://github.com/kunikita7-jpg/taskflow-releases/releases/download/v1.9.47/TaskFlow-Setup-1.9.47.exe"
 }
