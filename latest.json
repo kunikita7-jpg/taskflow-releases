@@ -1,12 +1,12 @@
 {
   "app": "TaskFlow",
-  "version": "1.9.45",
-  "code": 52,
+  "version": "1.9.46",
+  "code": 53,
   "date": "2026-12-12",
   "notes": [
-    "Вид «Фокус»: убрана полоса прокрутки",
-    "Вид «Поток»: окно больше не уезжает за край экрана"
+    "Журнал: импорт расписания из Excel и CSV работает",
+    "Файл можно перетащить в журнал или выбрать кнопкой"
   ],
-  "apk": "https://taskflow-sync.kunikita7.workers.dev/dl/TaskFlow-1.9.45.apk",
-  "exe": "https://github.com/kunikita7-jpg/taskflow-releases/releases/download/v1.9.45/TaskFlow-Setup-1.9.45.exe"
+  "apk": "https://taskflow-sync.kunikita7.workers.dev/dl/TaskFlow-1.9.46.apk",
+  "exe": "https://github.com/kunikita7-jpg/taskflow-releases/releases/download/v1.9.46/TaskFlow-Setup-1.9.46.exe"
 }
