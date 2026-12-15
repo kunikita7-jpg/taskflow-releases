@@ -1,13 +1,13 @@
 {
   "app": "TaskFlow",
-  "version": "1.9.51",
-  "code": 57,
-  "date": "2026-12-14",
+  "version": "1.9.52",
+  "code": 58,
+  "date": "2026-12-15",
   "notes": [
-    "Журнал: строка-заголовок из файла больше не попадает в расписание",
-    "Любую неделю можно удалить кнопкой ×",
-    "Повторная загрузка файла вернёт неделю"
+    "Журнал: расписание синхронизируется по адресу синхронизации",
+    "Старые версии больше не затирают расписание в облаке",
+    "Журнал: строка-заголовок из файла больше не попадает в расписание"
   ],
-  "apk": "https://taskflow-sync.kunikita7.workers.dev/dl/TaskFlow-1.9.51.apk",
-  "exe": "https://github.com/kunikita7-jpg/taskflow-releases/releases/download/v1.9.51/TaskFlow-Setup-1.9.51.exe"
+  "apk": "https://taskflow-sync.kunikita7.workers.dev/dl/TaskFlow-1.9.52.apk",
+  "exe": "https://github.com/kunikita7-jpg/taskflow-releases/releases/download/v1.9.52/TaskFlow-Setup-1.9.52.exe"
 }
