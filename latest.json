@@ -1,13 +1,12 @@
 {
   "app": "TaskFlow",
-  "version": "1.9.52",
-  "code": 58,
-  "date": "2026-12-15",
+  "version": "1.9.53",
+  "code": 59,
+  "date": "2026-12-17",
   "notes": [
-    "Журнал: расписание синхронизируется по адресу синхронизации",
-    "Старые версии больше не затирают расписание в облаке",
-    "Журнал: строка-заголовок из файла больше не попадает в расписание"
+    "Журнал: загруженное расписание можно редактировать",
+    "Журнал: можно выбрать, что показывать в расписании"
   ],
-  "apk": "https://taskflow-sync.kunikita7.workers.dev/dl/TaskFlow-1.9.52.apk",
-  "exe": "https://github.com/kunikita7-jpg/taskflow-releases/releases/download/v1.9.52/TaskFlow-Setup-1.9.52.exe"
+  "apk": "https://taskflow-sync.kunikita7.workers.dev/dl/TaskFlow-1.9.53.apk",
+  "exe": "https://github.com/kunikita7-jpg/taskflow-releases/releases/download/v1.9.53/TaskFlow-Setup-1.9.53.exe"
 }
